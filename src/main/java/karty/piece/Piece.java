@@ -29,7 +29,7 @@ abstract public class Piece {
         return result;
     }
 
-    private boolean isSquareAvailableToMove(Coordinates newCoordinates, Board board) {
+    protected boolean isSquareAvailableToMove(Coordinates newCoordinates, Board board) {
         return board.isSquareEmpty(newCoordinates) || board.getPiece(newCoordinates).color != color;
     }
 

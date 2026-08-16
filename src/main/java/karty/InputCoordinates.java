@@ -61,12 +61,12 @@ public class InputCoordinates {
         }
     }
 
-    public static void main(String[] args) {
-        Board board = new Board();
-        board.setupDefaultPiecesPositions();
-        BoardConsoleRenderer renderer = new BoardConsoleRenderer();
-        renderer.render(board);
-        Coordinates coordinates = inputPieceCoordinatesForColor(Color.WHITE, board);
-        System.out.println(coordinates);
-    }
+//    public static void main(String[] args) {
+//        Board board = new Board();
+//        board.setupDefaultPiecesPositions();
+//        BoardConsoleRenderer renderer = new BoardConsoleRenderer();
+//        renderer.render(board);
+//        Coordinates coordinates = inputPieceCoordinatesForColor(Color.WHITE, board);
+//        System.out.println(coordinates);
+//    }
 }

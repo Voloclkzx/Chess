@@ -23,6 +23,7 @@ public class Game {
             Coordinates sourceCoordinates = InputCoordinates.inputPieceCoordinatesForColor(isWhiteToMove ? Color.WHITE : Color.BLACK, board);
             Piece piece = board.getPiece(sourceCoordinates);
             Set<Coordinates> availableMoveSquares = piece.getAvailableMoveSquares(board);
+            renderer.render(board, piece);
 
             Coordinates targetCoordinates = InputCoordinates.inputAvalaibleSquare(availableMoveSquares);
 

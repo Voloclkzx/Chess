@@ -24,6 +24,7 @@ public class Board {
     }
 
     public void setupDefaultPiecesPositions() {
+
         for (File file : File.values()) {
             putPiece(new Coordinates(file, 2), new Pawn(Color.WHITE, new Coordinates(file, 2)));
             putPiece(new Coordinates(file, 7), new Pawn(Color.BLACK, new Coordinates(file, 7)));
